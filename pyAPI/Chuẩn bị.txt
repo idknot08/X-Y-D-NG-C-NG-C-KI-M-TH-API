@@ -1,0 +1,14 @@
+
+
+
+
+{
+  "clientName": "DragonZ APK",
+  "clientEmail": "KTLT_KMA_NHOM7@example.com"
+}
+
+  "authorization": "632e20c1ea78a3251b4da2f318abf4315c062d371abb71664541dde10d1da5ca"
+
+"cartId1": "fsoZBmBQBHKsfUS3MjL26" :  "itemId": 563865312,   "itemId": 846320063 ,  "itemId": 405449173
+"cartId2": "93OtKYARO5-5mVR5Y2yFb" :  "itemId": 627733960 ,  "itemId": 702835018 ,  "itemId": 809612138
+

@@ -1,0 +1,141 @@
+[
+    {
+        "method": "GET",
+        "url": "https://simple-grocery-store-api.glitch.me/products?category=candy&results=2",
+        "headers": {
+            "Content-Type": "application/json"
+        },
+        "body": {},
+        "_comment" : "TH1: Query params được cung cấp đầy đủ (thành công)"
+    },
+    {
+        "method": "GET",
+        "url": "https://simple-grocery-store-api.glitch.me/products?category=candy",
+        "headers": {
+            "Content-Type": "application/json"
+        },
+        "body": {},
+        "_comment" : "TH2.1: Thiếu 1 param results"
+    },
+    {
+        "method": "GET",
+        "url": "https://simple-grocery-store-api.glitch.me/products?results=2",
+        "headers": {
+            "Content-Type": "application/json"
+        },
+        "body": {},
+        "_comment" : "TH2.2: Thiếu 1 param category"
+    },
+    {
+        "method": "GET",
+        "url": "https://simple-grocery-store-api.glitch.me/products?category&results",
+        "headers": {
+            "Content-Type": "application/json"
+        },
+        "body": {},
+        "_comment" : "TH2.3: Thiếu 2 param category, results"
+    },
+    {
+        "method": "GET",
+        "url": "https://simple-grocery-store-api.glitch.me/products?category=mango&results=2",
+        "headers": {
+            "Content-Type": "application/json"
+        },
+        "body": {},
+        "_comment" : "TH3.1: Query param category không hợp lệ"
+    },
+    {
+        "method": "GET",
+        "url": "https://simple-grocery-store-api.glitch.me/products?category=candy&results=100",
+        "headers": {
+            "Content-Type": "application/json"
+        },
+        "body": {},
+        "_comment" : "TH3.2: Query param results không hợp lệ"
+    },
+    {
+        "method": "GET",
+        "url": "https://simple-grocery-store-api.glitch.me/carts/iyN8_qK-S5xhlYBnmznjG/items",
+        "headers": {
+            "Content-Type": "application/json"
+        },
+        "body": {},
+        "_comment" : "TH1.1: Sử dụng path variables thành công. Kiểm tra giỏ hàng"
+    },
+    {
+        "method": "DELETE",
+        "url": "https://simple-grocery-store-api.glitch.me/carts/iyN8_qK-S5xhlYBnmznjG/items/986685115",
+        "headers": {
+            "Content-Type": "application/json"
+        },
+        "body": {},
+        "_comment" : "TH1.1: Sử dụng path variables thành công. Xóa 1 sản phẩm trong giỏ"
+    },
+    {
+        "method": "PATCH",
+        "url": "https://simple-grocery-store-api.glitch.me/orders/ORDER_ID_SAI",
+        "headers": {
+            "Content-Type": "application/json",
+            "authorization": "abaf68a9d99f58b1eff67549db30ee62c01ebef16e6d15206440f5aaf23c6155"
+        },
+        "body": {
+            "customerName": "KMA KTLT 123X"
+        },
+        "_comment" : "TH2: Sử dụng path variables sai"
+    },
+    {
+        "method": "GET",
+        "url": "https://simple-grocery-store-api.glitch.me/carts/cartId/items",
+        "headers": {
+            "Content-Type": "application/json"
+        },
+        "body": {},
+        "_comment" : "TH3: Không cung cấp path variables"
+    },
+    {
+        "method": "POST",
+        "url": "https://simple-grocery-store-api.glitch.me/api-clients",
+        "headers": {
+            "Content-Type": "application/json"
+        },
+        "body": {
+            "clientName": "Hello World v1x",
+            "clientEmail": "Python3.13.v1x@example.com"
+        },
+        "_comment" : "TH1: Gửi thông tin thành công (người dùng mới)"
+    },
+    {
+        "method": "POST",
+        "url": "https://simple-grocery-store-api.glitch.me/api-clients",
+        "headers": {
+            "Content-Type": "application/json"
+        },
+        "body": {
+            "clientName": "Hello World v1x",
+            "clientEmail": "Python3.13.v1x@example.com"
+        },
+        "_comment" : "TH2: Gửi lại cùng clientName và clientEmail để kiểm tra trùng dữ liệu"
+    },
+    {
+        "method": "POST",
+        "url": "https://simple-grocery-store-api.glitch.me/api-clients",
+        "headers": {
+            "Content-Type": "application/json"
+        },
+        "body": {
+            "clientName": "Hello World 123x"
+        },
+        "_comment" : "TH3.1: Không điền clientEmail để kiểm tra trường hợp thiếu thông tin"
+    },
+    {
+        "method": "POST",
+        "url": "https://simple-grocery-store-api.glitch.me/api-clients",
+        "headers": {
+            "Content-Type": "application/json"
+        },
+        "body": {
+            "clientEmail": "Python321x@example.com"
+        },
+        "_comment" : "TH3.2: Không điền clientName để kiểm tra trường hợp thiếu thông tin"
+    }
+]
